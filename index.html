@@ -8,7 +8,7 @@
 </head>
 <body>
     <div class="sidebar">
-        <div class="dashboard"><a href=""></a>Dashboard</div>
+        <div class="dashboard"><a href="#"><img src="icons/dashboard_32dp_1F1F1F_FILL0_wght400_GRAD0_opsz40.svg" width="32" height="32" class="icon">Dashboard</a></div>
         <ul class="menu">
             <li><a href="#"><img src="icons/home_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" width="24" height="24" class="icon">Home</a></li>
             <li><a href="#"><img src="icons/account_box_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" width="24" height="24" class="icon">Profile</a></li>
@@ -24,16 +24,32 @@
     </div>
     <div class="rightPart">
         <div class="header">
-            <div class="seach"></div>
+            <div class="search-container">
+                <img 
+                    src="icons/search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" 
+                    alt="Search" 
+                    width="24" 
+                    height="24" 
+                    class="search-icon"
+                >
+                <input 
+                    type="search" 
+                    class="search-input" 
+                    placeholder="Search tasks, projects..." 
+                    autocomplete="off"
+                >
+            </div>
             <ul class="links">
-                <li><a href=""></a>Icon</li>
-                <li><a href=""></a>Icon2</li>
-                <li>Name</li>
+                <li><a href="#"><img src="icons/notifications_active_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" width="24" height="24" class="icon"></a></li>
+                <li><a href="#"><img src="images/profile-main.png" width="24" height="24" class="icon"></a></li>
+                <li>John Jones</li>
             </ul>
-            <div class="profile">
-                <img src="" alt="" class="profile-image">
-                <p>Hello</p>
-                <p>Name</p>
+            <div class="profile-container">
+                <img src="./images/profile-main.png" width="60" height="60" class="profile-image">
+                <div class="profile_description">
+                    <p>Hello,</p>
+                    <p>John Jones (@jjsolar)</p>
+                </div>
             </div>
             <div class="buttons">
                 <button>New</button>
